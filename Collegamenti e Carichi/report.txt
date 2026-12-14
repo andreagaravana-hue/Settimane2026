@@ -1,0 +1,7 @@
+Collegamenti totali 4
+Misure lette:  4
+Carico del nodo N03 = 140
+Carico del nodo N04 = 110
+Carico del nodo N01 = 160
+Carico del nodo N02 = 190
+Carico totale massimo: 190
